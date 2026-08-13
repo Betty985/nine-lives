@@ -1,0 +1,6 @@
+packages:
+  - 'packages/*'
+
+# 允许 esbuild 运行安装脚本（tsx 的依赖，需要 platform binary）
+allowBuilds:
+  esbuild: true

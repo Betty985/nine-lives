@@ -1,0 +1,28 @@
+{
+  "name": "mini-frameworks",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev:vue": "pnpm --filter @mini/mini-vue dev",
+    "dev:react": "pnpm --filter @mini/mini-react dev",
+    "prepare": "husky",
+    "commit": "cz"
+  },
+  "lint-staged": {
+    "*.{js,ts,jsx,tsx,json}": "prettier --write"
+  },
+  "config": {
+    "commitizen": {
+      "path": "./node_modules/cz-conventional-changelog"
+    }
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^21.2.1",
+    "@commitlint/config-conventional": "^21.2.0",
+    "commitizen": "^4.3.2",
+    "cz-conventional-changelog": "^3.3.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.3.0",
+    "prettier": "^3.9.6"
+  }
+}
