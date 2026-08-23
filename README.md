@@ -15,6 +15,7 @@
 
 - [背景](#背景)
 - [项目结构](#项目结构)
+- [设计文档](#设计文档)
 - [快速开始](#快速开始)
 - [模块说明](#模块说明)
 - [技术栈](#技术栈)
@@ -63,6 +64,20 @@ mini-frameworks/
 ```
 
 依赖关系保持极简：`shared` 不依赖任何包，`mini-vue` / `mini-react` / `mini-next` 各自仅依赖 `shared`。
+
+## 设计文档
+
+动手前先把"为什么"写清楚。每个实现步骤都对应一篇设计文档（见 [docs/](docs/)），
+回答"框架为什么做这些事情"与"为什么采用这种方案"，并附权威信源：
+
+| 文档 | 回答的问题 |
+| --- | --- |
+| [为什么需要响应式系统](docs/vue/why-reactivity.md) | 为什么用 Proxy 而不是 `Object.defineProperty` |
+| [为什么需要渲染器与虚拟 DOM](docs/vue/why-renderer.md) | 为什么拆分 runtime-core / runtime-dom |
+| [为什么需要模板编译器](docs/vue/why-compiler.md) | 编译时与运行时如何分工 |
+| [为什么需要 Fiber 协调器](docs/react/why-fiber.md) | 为什么全量重渲染需要可中断、带优先级的调度 |
+| [为什么是 JSX 而不是模板](docs/react/why-jsx.md) | 为什么没有模板编译器、为什么拆分 react / react-dom |
+| [为什么需要 Hooks](docs/react/why-hooks.md) | 为什么 Hooks 取代 class，调用顺序为什么不能乱 |
 
 ## 快速开始
 
